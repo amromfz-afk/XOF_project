@@ -1,0 +1,155 @@
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Tajawal', sans-serif;
+}
+
+body.space-body {
+    background-color: #0b0f19; /* الخلفية الكحلية الداكنة */
+    color: #f1f5f9; /* اللون العام للنصوص طويل المدى */
+    min-height: 100vh;
+    padding: 30px 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+
+/* صندوق الرسالة التحذيرية الجانبية على جنب الشاشة */
+.side-alert-box {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background: #ef4444;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    box-shadow: 0 4px 15px rgba(239, 68, 68, 0.4);
+    z-index: 9999;
+    max-width: 320px;
+    border-right: 5px solid #b91c1c;
+    animation: slideIn 0.3s ease-out;
+}
+@keyframes slideIn { from { transform: translateX(120%); } to { transform: translateX(0); } }
+
+.space-header { text-align: center; margin-bottom: 35px; width: 100%; }
+.space-header h1 { font-size: 2.1rem; color: #ffffff !important; text-shadow: 0 0 15px rgba(59, 130, 246, 0.4); margin-bottom: 10px; }
+.space-header p { color: #94a3b8 !important; font-size: 1rem; }
+
+/* الكروت والتخطيط المتجاوب للرئيسية والفرعية */
+.space-container { display: flex; gap: 30px; width: 100%; max-width: 1100px; justify-content: center; flex-wrap: wrap; }
+.space-container.single-box { max-width: 600px; }
+
+.space-card { 
+    background: #111827 !important; 
+    border: 1px solid #1f2937; 
+    border-radius: 12px; 
+    padding: 30px; 
+    flex: 1; 
+    min-width: 290px; 
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3); 
+    transition: all 0.3s ease;
+}
+
+/* تأثير البروز المطور للكروت عند حرك الماوس */
+.space-card:hover {
+    transform: translateY(-5px);
+    border-color: #3b82f6;
+    box-shadow: 0 15px 30px rgba(59, 130, 246, 0.2);
+}
+
+/* إصلاح ألوان العناوين داخل الكروت للتأكيد أنها بيضاء دائماً */
+.space-card h3 { 
+    font-size: 1.35rem; 
+    color: #ffffff !important; 
+    margin-top: 10px;
+    margin-bottom: 10px; 
+}
+.space-card p { 
+    color: #cbd5e1 !important; 
+    font-size: 0.95rem; 
+    line-height: 1.6; 
+    margin-bottom: 20px; 
+}
+
+.status-badge { padding: 5px 14px; border-radius: 20px; font-size: 0.85rem; font-weight: bold; display: inline-block; margin-bottom: 10px; }
+.block-badge { background: rgba(59, 130, 246, 0.15); color: #60a5fa !important; border: 1px solid rgba(59, 130, 246, 0.3); }
+
+/* الأزرار وعناصر التحكم وتأثير البروز واللمعان */
+.action-btn { 
+    display: block; 
+    width: 100%; 
+    padding: 12px; 
+    border: none; 
+    border-radius: 6px; 
+    font-weight: bold; 
+    font-size: 1rem; 
+    text-align: center; 
+    text-decoration: none; 
+    cursor: pointer; 
+    transition: all 0.2s ease; 
+}
+
+/* إعادة تلوين الزر الأول باللون الأزرق المستقبلي الصريح */
+.submit-btn { 
+    background: #3b82f6 !important; 
+    color: #ffffff !important; 
+}
+.submit-btn:hover { 
+    background: #2563eb !important; 
+    transform: scale(1.02); 
+    box-shadow: 0 0 15px rgba(59, 130, 246, 0.6); 
+}
+
+/* تأثيرات الماوس للزر الأخضر الفاتح */
+.space-card a[style*="background: #10b981"]:hover {
+    background: #059669 !important;
+    transform: scale(1.02);
+    box-shadow: 0 0 15px rgba(16, 185, 129, 0.6);
+}
+
+/* مدخلات الاستمارة */
+.input-group { margin-bottom: 18px; text-align: right; }
+.input-group label { display: block; margin-bottom: 6px; color: #cbd5e1; font-size: 0.9rem; }
+.input-group input, .input-group select { width: 100%; padding: 12px; background: #0b0f19; border: 1px solid #374151; color: white; border-radius: 6px; font-size: 0.95rem; }
+.input-group input:focus, .input-group select:focus { outline: none; border-color: #3b82f6; }
+
+/* شاشة المحاكاة والعدادات */
+.cabinet-box { background: #111827; border: 1px solid #1f2937; border-radius: 16px; padding: 25px; width: 100%; }
+.game-screen { background: #030712; border: 1px solid #374151; min-height: 260px; border-radius: 8px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 25px; margin-bottom: 20px; position: relative; }
+
+.hologram-card { background: rgba(59, 130, 246, 0.05); border: 2px solid #3b82f6; border-radius: 10px; padding: 20px; width: 100%; box-shadow: 0 0 20px rgba(59, 130, 246, 0.2); animation: holoPulse 2s infinite ease-in-out; }
+@keyframes holoPulse { 0%, 100% { opacity: 0.95; } 50% { opacity: 1; } }
+.holo-glow { position: absolute; top:0; left:0; width:100%; height:4px; background:#3b82f6; box-shadow: 0 0 10px #3b82f6; animation: holoScan 2.5s infinite linear; }
+@keyframes holoScan { 0% { top: 0%; } 50% { top: 100%; } 100% { top: 0%; } }
+.hologram-card h4 { color: #60a5fa; font-size: 1.2rem; margin-bottom: 10px; }
+.holo-text { color: #cbd5e1; font-size: 0.9rem; line-height: 1.5; margin-bottom: 15px; }
+.holo-meta { background: rgba(0,0,0,0.3); padding: 10px; border-radius: 6px; text-align: right; margin-bottom: 15px; font-size: 0.85rem; color: #94a3b8; }
+.holo-meta span { color: #ffffff; font-weight: bold; }
+
+.cancel-container { color: #f87171; font-size: 0.9rem; font-weight: bold; }
+.cancel-actions { display: flex; gap: 10px; justify-content: center; margin-top: 8px; }
+.cancel-trigger, .pause-trigger { padding: 6px 12px; border: none; border-radius: 4px; font-weight: bold; cursor: pointer; font-size: 0.85rem; transition: all 0.2s; }
+.cancel-trigger { background: #ef4444; color: white; }
+.pause-trigger { background: #f59e0b; color: white; }
+.cancel-trigger:hover, .pause-trigger:hover { transform: scale(1.05); filter: brightness(1.2); }
+
+.controls-row { display: flex; }
+.control-trigger.start { width: 100%; padding: 14px; background: #3b82f6; color: white; border: none; border-radius: 6px; font-weight: bold; font-size: 1rem; cursor: pointer; transition: all 0.2s; }
+.control-trigger.start:hover { background: #2563eb; transform: scale(1.01); }
+.control-trigger.disabled { background: #1f2937 !important; color: #4b5563 !important; cursor: not-allowed; opacity: 0.5; }
+
+.hidden { display: none !important; }
+@keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.5; } }
+.shake-effect { animation: spaceShake 0.2s ease-in-out; }
+@keyframes spaceShake { 0%, 100% { transform: translate(0,0); } 50% { transform: translate(-3px, 1px); } }
+.back-link { color: #64748b; text-decoration: none; font-size: 0.95rem; }
+.back-link:hover { color: #3b82f6; text-decoration: underline; }
+
+/* تلوين نصوص الفوتر والروابط بالأسفل لتكون واضحة تماماً */
+.space-footer { text-align: center; padding: 25px; border-top: 1px solid #1f2937; color: #94a3b8 !important; width: 100%; margin-top: 40px; font-size: 0.9rem; }
+.space-footer h3 { color: #ffffff !important; margin-bottom: 5px; }

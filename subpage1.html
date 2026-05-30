@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تسجيل وتوثيق الهوية الرقمية</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="space-body">
+
+    <header class="space-header">
+        <h1>📜 وثيقة رخصة الهجرة وتفعيل السوار</h1>
+        <p>أدخل بياناتك لحجز مقعدك وتوثيق نوع سوارك التقني والوجهة المحددة في الرحلة.</p>
+    </header>
+
+    <main class="space-container single-box">
+        <section class="space-card">
+            <form id="identity-form">
+                <div class="input-group">
+                    <label>اسم رائد الفضاء الثنائي (حروف فقط):</label>
+                    <input type="text" id="user-name" required pattern="^[a-zA-Z\u0600-\u06FF\s]+$" title="الرجاء إدخال حروف فقط" placeholder="مثال: أحمد الحربي">
+                </div>
+
+                <div class="input-group">
+                    <label>البريد الإلكتروني المجرّي:</label>
+                    <input type="email" id="user-email" required placeholder="name@galaxy.local">
+                </div>
+
+                <div class="input-group">
+                    <label>نوع السوار الرقمي المعياري:</label>
+                    <select id="user-wristband" required>
+                        <option value="">اختر طراز السوار الفلكي...</option>
+                        <option value="سوار سيلفر الكمومي 🪙">سوار سيلفر الكمومي 🪙</option>
+                        <option value="سوار النيون الهولوغرامي 🟢">سوار النيون الهولوغرامي 🟢</option>
+                        <option value="سوار الكاندام السيبراني 🤖">سوار الكاندام السيبراني 🤖</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label>الوجهة المجرّية المستهدفة:</label>
+                    <select id="user-destination" required>
+                        <option value="">اختر وجهتك الفضائية...</option>
+                        <option value="ميناء المدينة الرقمية 01 (مدار المريخ) 🪐💻">ميناء المدينة الرقمية 01 (مدار المريخ) 🪐💻</option>
+                        <option value="محطة القمر الصناعي الفضائي (المحور المداري) 🛰️">محطة القمر الصناعي الفضائي (المحور المداري) 🛰️</option>
+                        <option value="مستعمرة كبلر الكمومية (القطب الجنوبي) 🧬">مستعمرة كبلر الكمومية (القطب الجنوبي) 🧬</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="action-btn submit-btn">بصم وتوثيق السوار والوجهة 🔒</button>
+            </form>
+        </section>
+    </main>
+
+    <div style="text-align: center; margin-top: 30px;">
+        <a href="index.html" class="back-link">← العودة لمحطة الإقلاع الرئيسية</a>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>

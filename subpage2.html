@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لوحة التحكم بالرحلة الفضائية</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="space-body">
+
+    <div id="side-alert" class="side-alert-box hidden">
+        ⚠️ نظام الأمان: سجل بياناتك وحدد وجهتك أولاً في الخطوة الأولى لتتمكن من تشغيل البوابة!
+    </div>
+
+    <header class="space-header">
+        <h1>🌌 محاكي الملاحة والاندفاع النفاث للكونتوم</h1>
+        <p>مقصورة التحكم الآمنة - فتح الثقب الدودي المباشر للمستقبل.</p>
+    </header>
+
+    <main class="space-container single-box">
+        <div class="cabinet-box" id="game-cabinet">
+            
+            <div class="game-screen" id="screen-display">
+                
+                <div id="lock-screen-text" class="hidden">🔒 النظام محجوب.. يرجى الرجوع وتسجيل البيانات وتحديد الوجهة أولاً</div>
+
+                <div id="live-game" class="hidden">
+                    <h2 style="color: #60a5fa; margin-bottom: 15px; font-size: 1.2rem;">🛸 مصفوفة الكموم نشطة</h2>
+                    <div style="color: #f59e0b; font-weight: bold; font-size: 1.1rem; animation: pulse 1s infinite;">جاري فتح الثقب الدودي...</div>
+                    <div id="progress-val" style="font-size: 2.8rem; font-weight: bold; color: #3b82f6; margin-top: 10px;">0%</div>
+                </div>
+
+                <div id="hologram-ticket" class="hologram-card hidden">
+                    <div class="holo-glow"></div>
+                    <h4>🌌 تم الحجز وتوثيق الشفرة الحيوية!</h4>
+                    <p class="holo-text">تم تشفير الهوية وحقن تذكرتك الرقمية داخل الشريحة الحيوية لمعصمك (المعرف الحيوي)، جاري ربط البوابة ببصمة عينك وتوجيه مسار القفز الكمي للوجهة المحددة.</p>
+                    <div class="holo-meta">
+                        <p>👤 الراكب: <span id="ticket-name">---</span></p>
+                        <p>📟 طراز السوار: <span id="ticket-band">---</span></p>
+                        <p>📍 الوجهة المحجوزة: <span id="ticket-dest" style="color: #60a5fa;">---</span></p>
+                    </div>
+                    
+                    <div id="cancel-zone" class="cancel-container">
+                        <p>تثبيت الحجز النهائي خلال: <span id="countdown-timer">3</span> ثوانٍ</p>
+                        <div class="cancel-actions">
+                            <button id="cancel-btn" class="cancel-trigger">❌ إلغاء الرحلة</button>
+                            <button id="pause-btn" class="pause-trigger">⏸️ إيقاف مؤقت</button>
+                        </div>
+                    </div>
+                    <div id="final-lock-msg" class="hidden" style="color: #10b981; font-weight: bold; margin-top: 10px;">🔒 تم غلق البوابة وتأكيد مسار الملاحة بنجاح!</div>
+                </div>
+            </div>
+
+            <div class="controls-row">
+                <button id="start-btn" class="control-trigger start disabled" disabled>🚀 إطلاق محرك الدفع</button>
+            </div>
+        </div>
+    </main>
+
+    <div style="text-align: center; margin-top: 30px;">
+        <a href="index.html" class="back-link">← العودة لمحطة الإقلاع الرئيسية</a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
